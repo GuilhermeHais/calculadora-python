@@ -3,6 +3,7 @@ cores = {'Limpa': '\033[m',
          'Vermelho': '\033[1;31m',
          'Verde': '\033[1;32m'}
 
+print('{:=^40}'.format(' CALCULADORA '))
 operacao = input('Insira qual operação deseja realizar (+; -; *; /; r; %; ^; **): ')
 num1 = float(input('Digite um número: '))
 num2 = float(input('Digite outro número: '))
